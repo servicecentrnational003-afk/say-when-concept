@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Say When, a dental practice in Chicago for people who put it off</title>
+<meta name="description" content="See a whole filling from the chair, minute by minute, before you book one. Say when, and we stop. A concept site by SFX Studio.">
+<meta property="og:title" content="Say when, and we stop">
+<meta property="og:description" content="A dental practice for people who are afraid of the dentist. See a whole filling from the chair before you book one.">
+<meta property="og:image" content="https://servicecentrnational003-afk.github.io/say-when-concept/promo/cover.jpg">
+<meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0e3f36">
+<link rel="icon" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mona+Sans:wdth,wght@75..125,200..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#worst">Skip the visit</a>
+
+<main>
+<section class="visit" id="visit" aria-label="A filling, seen from the chair">
+  <div class="view" id="view">
+    <img class="on" data-f="lie" src="img/f-lie.jpg" width="1536" height="1024" alt="Looking up from the dental chair at a ceiling painted with swimmers in green water" fetchpriority="high">
+  </div>
+  <header class="bar">
+    <a class="name" href="#visit">Say When</a>
+    <nav aria-label="Main"><a href="#worst">Your fears</a><a href="#tray">The tools</a><a href="#prices">Prices</a><a class="book" href="#book">Book</a></nav>
+  </header>
+  <p class="still" id="still" aria-hidden="true">Breathe</p>
+  <button class="stop" id="stop" type="button" hidden><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M15 26V11.500a2.500 2.500 0 0 1 5 0V22h1V7.500a2.500 2.500 0 0 1 5 0V22h1V9.500a2.500 2.500 0 0 1 5 0V24h1V15a2.500 2.500 0 0 1 5 0v14c0 8-5 13-12 13-6 0-9-3-12-8l-5.200-8.600a2.600 2.600 0 0 1 4.300-2.900L15 26z"/></svg><span id="stopt">Stop</span></button>
+  <div class="floor">
+    <div class="talk" id="talk">
+      <h1 id="title">Say when, and we stop</h1>
+      <p id="text">A dental practice in Logan Square, Chicago, for people who put it off. Lie back and see a whole filling from the chair before you book one.</p>
+    </div>
+    <div class="ctl">
+      <button class="go" id="play" type="button">Lie back</button>
+      <label class="snd"><input type="checkbox" id="sound"> <span>With sound</span></label>
+    </div>
+    <div class="film" id="film" hidden>
+      <input type="range" id="t" min="0" max="41" step="0.05" value="0" aria-label="Minute of the visit">
+      <ol id="marks"></ol>
+    </div>
+  </div>
+</section>
+
+<section class="worst" id="worst">
+  <h2>What is the worst part for you?</h2>
+  <p>Pick as many as you like. We read it before you arrive, so you don’t have to say it out loud.</p>
+  <div class="fears" id="fears" role="group" aria-label="What worries you"></div>
+  <aside class="note" aria-live="polite"><h3>Your note to Dr. Abara</h3><p id="note"></p><h3 id="planh" hidden>What we will do</h3><ul id="plan"></ul><a href="#book" id="noteb" hidden>Book with this note</a></aside>
+</section>
+
+<section class="tray" id="tray">
+  <div class="cloth"><img src="img/tray.jpg" width="1536" height="1024" loading="lazy" alt="Five dental instruments on a red cloth: a mirror, an ultrasonic scaler, a drill, a suction straw and a curing light"><div class="spots" id="spots"></div></div>
+  <div class="hear">
+    <h2>Hear them here first</h2>
+    <p>Most of the fear is the sound. Press a tool and turn it up at home, where nothing happens next.</p>
+    <div class="tool" aria-live="polite"><h3 id="tn"></h3><p id="tw"></p><p id="tf"></p></div>
+    <button class="go" id="hearb" type="button">Play the sound</button>
+    <label class="sw"><input type="checkbox" id="phones"> <span>Put our headphones on</span></label>
+    <p class="fine">These sounds are made by your browser and only resemble the real ones.</p>
+  </div>
+</section>
+
+<section class="sit" id="sit">
+  <img src="img/door.jpg" width="1536" height="1024" loading="lazy" alt="A brick corner building in the early morning with a green door and one dental chair behind the window">
+  <div><h2>Come and just sit</h2><p>Your first visit can be fifteen minutes in the chair with your mouth closed. You see the ceiling, meet us and go home. It’s free, and nobody asks when you last came.</p><a class="go" href="#book" data-visit="sit">Book a sit</a></div>
+</section>
+
+<section class="who" id="who">
+  <figure><img src="img/abara.jpg" width="1200" height="1500" loading="lazy" alt="Dr. Lena Abara, a woman with grey curly hair and round glasses, in green scrubs"><figcaption><h3>Dr. Lena Abara</h3><p>Dentist. Works with one patient at a time and tells you what comes next before she does it.</p></figcaption></figure>
+  <figure><img src="img/theo.jpg" width="1200" height="1500" loading="lazy" alt="Theo Quinn, a young man with short black hair and freckles, in red scrubs, holding up an open palm"><figcaption><h3>Theo Quinn</h3><p>Assistant. Watches your left hand the whole time. If it goes up, he is the one who says stop.</p></figcaption></figure>
+  <h2>One works, the other watches your hand</h2>
+</section>
+
+<section class="prices" id="prices">
+  <h2>Know the price and the minutes before the chair goes back</h2>
+  <div class="scroll"><table><thead><tr><th scope="col">Visit</th><th scope="col">In the chair</th><th scope="col">With the drill</th><th scope="col">Price</th></tr></thead><tbody id="rows"></tbody></table></div>
+  <p class="fine">Sample prices for a concept site. If we find something else, we stop and tell you the new price first.</p>
+</section>
+
+<section class="book" id="book">
+  <h2>Pick a quiet hour</h2>
+  <form id="form" novalidate>
+    <fieldset><legend>What for?</legend><div class="opts" id="kind"></div></fieldset>
+    <fieldset><legend>Which day?</legend><div class="opts" id="days"></div></fieldset>
+    <fieldset><legend>What time?</legend><div class="opts" id="hours"></div></fieldset>
+    <fieldset><legend>How should we reach you?</legend><div class="opts" id="reach"></div>
+      <div class="two"><label for="fn">First name<input id="fn" name="name" autocomplete="given-name" required></label><label for="ph"><span id="phl">Mobile number</span><input id="ph" name="phone" type="tel" autocomplete="tel" required></label></div>
+      <p class="err" id="err" role="alert"></p>
+    </fieldset>
+    <button class="go" type="submit">Book this hour</button>
+  </form>
+  <div class="slip" id="slip"><h3 id="sh"></h3><p id="sd"></p><p id="sn"></p><p id="sc"></p></div>
+</section>
+</main>
+
+<footer>
+  <div><h2>If it hurts right now</h2><p>Call us and say “it hurts”. That’s enough.</p><a class="tel" href="tel:+13125550142">(312) 555-0142</a></div>
+  <p class="fine">Say When is a fictional practice and this is a concept site by <a href="https://www.fiverr.com/sfx501">SFX Studio</a>. People and places in the photos are made with AI. Nothing here is medical advice, and the booking form sends nothing.</p>
+</footer>
+<script src="js/sound.js"></script><script src="js/main.js"></script>
+</body>
+</html>
